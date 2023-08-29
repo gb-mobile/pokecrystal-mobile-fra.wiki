@@ -1,5 +1,6 @@
-```	
-text "On est @"
+
+`
+	text "On est @"
 	text_ram wStringBuffer3
 	text "."
 	line "Ca veut dire que"
@@ -19,9 +20,12 @@ text "On est @"
 	cont "sera noté."
 
 	para "Alors? On tente"
-	line "sa chance?" ```
+	line "sa chance?" 
+`
 
-```	text "On est @"
+
+`
+	text "On est @"
 	text_ram wStringBuffer3
 	text "."
 	line "Ca veut dire que"
@@ -41,9 +45,12 @@ text "On est @"
 	cont "qui sera noté."
 
 	para "Alors? On tente"
-	line "sa chance?" ```
+	line "sa chance?" 
+`
 
-```	text "Oh-oh... Tu as un"
+
+`
+	text "Oh-oh... Tu as un"
 	line "OEUF en premier"
 	cont "dans ton équipe."
 
@@ -51,9 +58,12 @@ text "On est @"
 	line "#MON de ton"
 
 	para "choix et viens me"
-	line "voir." ```
+	line "voir." 
+`
 
-```	text "Oh-oh... Tu as un"
+
+`
+	text "Oh-oh... Tu as un"
 	line "OEUF en premier"
 	cont "dans ton équipe."
 
@@ -61,9 +71,12 @@ text "On est @"
 	line "#MON de ton"
 
 	para "choix et reviens"
-	line "me voir." ```
+	line "me voir." 
+`
 
-```	text "Oh-oh..."
+
+`
+	text "Oh-oh..."
 	line "Le premier #MON"
 
 	para "de ton équipe ne"
@@ -73,9 +86,12 @@ text "On est @"
 	line "#MON de ton"
 
 	para "choix et viens me"
-	line "voir." ```
+	line "voir." 
+`
 
-```	text "Oh-oh..."
+
+`
+	text "Oh-oh..."
 	line "Le premier #MON"
 
 	para "de ton équipe ne"
@@ -85,9 +101,12 @@ text "On est @"
 	line "#MON de ton"
 
 	para "choix et reviens"
-	line "me voir." ```
+	line "me voir." 
+`
 
-```	text "Elle contient"
+
+`
+	text "Elle contient"
 	line "DRACOSOUFFLE."
 
 	para "Quoi? Non, ça n'a"
@@ -96,9 +115,12 @@ text "On est @"
 
 	para "Ecoute: si tu la"
 	line "veux pas, t'as"
-	cont "qu'à la laisser." ```
+	cont "qu'à la laisser." 
+`
 
-```	text "Elle contient"
+
+`
+	text "Elle contient"
 	line "DRACOSOUFFLE."
 
 	para "Non, cela n'a rien"
@@ -107,419 +129,783 @@ text "On est @"
 
 	para "Si tu n'en veux"
 	line "pas, c'est pas"
-	cont "la peine." ```
+	cont "la peine." 
+`
 
-```	text "Tu as encore @"
+
+`
+	text "Tu as encore @"
 	text_ram wStringBuffer3
 	text_start
 	line "minute(s)."
 
 	para "Veux-tu t'arrêter"
-	line "maintenant?" ```
+	line "maintenant?" 
+`
 
-```	text "Tu as encore @"
+
+`
+	text "Tu as encore @"
 	text_ram wStringBuffer3
 	text_start
 	line "Minute(s)."
 
 	para "Veux-tu t'arrêter"
-	line "maintenant?" ```
+	line "maintenant?" 
+`
 
-```	text "<PLAY_G>,"
+
+`
+	text "<PLAY_G>,"
 	line "bonjour!"
 
 	para "C'est @"
 	text_ram wStringBuffer3
 	text "."
-	line "Ca va bien?" ```
+	line "Ca va bien?" 
+`
 
-```	text "<PLAY_G>,"
+
+`
+	text "<PLAY_G>,"
 	line "bonjour!"
 
 	para "C'est @"
 	text_ram wStringBuffer3
 	text "."
-	line "Ca va?" ```
+	line "Ca va?" 
+`
 
-```	text "Qui est-ce?"
+
+`
+	text "Qui est-ce?"
 
 	para "<PLAY_G>?"
 	line "Une seconde..."
 
 	para "<……>"
-	line "<……>" ```
+	line "<……>" 
+`
 
-```	text "<PLAY_G>, salut!"
+
+`
+	text "<PLAY_G>, salut!"
 
 	para "C'est @"
 	text_ram wStringBuffer3
 	text "."
-	line "Il fait beau, non?" ```
+	line "Il fait beau, non?" 
+`
 
-```	text "<PLAY_G>!"
+
+`
+	text "<PLAY_G>!"
 	line "Bonjour!"
 
 	para "C'est @"
 	text_ram wStringBuffer3
 	text "."
-	line "Il fait beau!" ```
+	line "Il fait beau!" 
+`
 
-```	text "...." ```
 
-```	text "…" ```
+`
+	text "...." 
+`
 
-```	text "Merci!"
+
+`
+	text "…" 
+`
+
+
+`
+	text "Merci!"
 	line "Tu es trop cool!"
 
 	para "Prends ceci en"
-	line "récompense." ```
+	line "récompense." 
+`
 
-```	text "Oui, c'est"
+
+`
+	text "Oui, c'est"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
 
 	para "Oh. <PLAY_G>!"
-	line "Salut!" ```
+	line "Salut!" 
+`
 
-```	text "Puis-je voir"
+
+`
+	text "Puis-je voir"
 	line "ton PASSE?"
 
 	para "OK. Ca marche."
-	line "Par ici." ```
+	line "Par ici." 
+`
 
-```	text "Puis-je voir votre"
+
+`
+	text "Puis-je voir votre"
 	line "PASSE train, s'il"
 	cont "vous plaît?"
 
 	para "Merci, c'est par"
-	line "là..." ```
+	line "là..." 
+`
 
-```	text "Du shopping sous"
+
+`
+	text "Du shopping sous"
 	line "le ciel!"
 
 	para "Etre sur le toit,"
-	line "c'est top." ```
+	line "c'est top." 
+`
 
-```	text "Faire des courses"
+
+`
+	text "Faire des courses"
 	line "sous le ciel!"
 
 	para "Ca c'est la super"
-	line "classe." ```
+	line "classe." 
+`
 
-```	text "La CHRONIQUE PKMN"
+
+`
+	text "La CHRONIQUE PKMN"
 	line "du PROF.CHEN!"
 	cont "Ecoutez-nous la"
-	cont "prochaine fois!" ```
+	cont "prochaine fois!" 
+`
 
-```	text "La CHRONIQUE PKMN"
+
+`
+	text "La CHRONIQUE PKMN"
 	line "du PROF.CHEN!"
 	cont "Bientôt de retour"
-	cont "sur les ondes!" ```
+	cont "sur les ondes!" 
+`
 
-```	text "On est arrivé"
+
+`
+	text "On est arrivé"
 	line "à DOUBLONVILLE."
 
 	para "Nous espérons vous"
-	line "revoir bientôt." ```
+	line "revoir bientôt." 
+`
 
-```	text "Nous sommes arri-"
+
+`
+	text "Nous sommes arri-"
 	line "vés à SAFRANIA."
 
-	para "A bientôt." ```
+	para "A bientôt." 
+`
 
-```	text "Donner un surnom"
+
+`
+	text "Donner un surnom"
 	line "à @"
 	text_ram wStringBuffer1
-	text "?" ```
+	text "?" 
+`
 
-```	text "Donner un surnom à"
+
+`
+	text "Donner un surnom à"
 	line "@"
 	text_ram wStringBuffer1
-	text "?" ```
+	text "?" 
+`
 
-```	text "Un @"
+
+`
+	text "Un @"
 	text_ram wEnemyMonNickname
 	text_start
-	line "sauvage apparaît!" ```
+	line "sauvage apparaît!" 
+`
 
-```	text_ram wEnemyMonNickname
+
+`
+	text_ram wEnemyMonNickname
 	text " sauvage"
-	line "apparaît!" ```
+	line "apparaît!" 
+`
 
-```	text "<PLAYER> trouve:"
+
+`
+	text "<PLAYER> trouve:"
 	line "@"
 	text_ram wStringBuffer3
-	text "!" ```
+	text "!" 
+`
 
-```	text "<PLAYER> trouve"
+
+`
+	text "<PLAYER> trouve"
 	line "@"
 	text_ram wStringBuffer3
-	text "." ```
+	text "." 
+`
 
-```	text "<PLAYER> trouve"
+
+`
+	text "<PLAYER> trouve"
 	line "@"
 	text_ram wStringBuffer3
-	text "!" ```
+	text "!" 
+`
 
-```	text "<PLAYER> trouve:"
+
+`
+	text "<PLAYER> trouve:"
 	line "@"
 	text_ram wStringBuffer3
-	text "." ```
+	text "." 
+`
 
-```	text "OK. Et bien"
-	line "à la prochaine." ```
 
-```	text "OK."
-	line "A la prochaine." ```
+`
+	text "OK. Et bien"
+	line "à la prochaine." 
+`
 
-```	text "Le départ est"
+
+`
+	text "OK."
+	line "A la prochaine." 
+`
+
+
+`
+	text "Le départ est"
 	line "proche. Tout le"
-	cont "monde à bord." ```
+	cont "monde à bord." 
+`
 
-```	text "Le départ est"
+
+`
+	text "Le départ est"
 	line "proche. Montez à"
-	cont "bord s.v.p." ```
+	cont "bord s.v.p." 
+`
 
-```	text "Un distributeur!"
+
+`
+	text "Un distributeur!"
 	line "Voyons ce qu'il y"
-	cont "a dedans..." ```
+	cont "a dedans..." 
+`
 
-```	text "Un distributeur"
+
+`
+	text "Un distributeur"
 	line "automatique!"
-	cont "Voilà le menu." ```
+	cont "Voilà le menu." 
+`
 
-```	text "Mais <PLAYER> ne"
+
+`
+	text "Mais <PLAYER> ne"
 	line "peut plus rien"
-	cont "porter." ```
+	cont "porter." 
+`
 
-```	text "Mais <PLAYER> ne"
+
+`
+	text "Mais <PLAYER> ne"
 	line "peut plus rien"
-	cont "porter!" ```
+	cont "porter!" 
+`
 
-```	text "Annuler le défi"
-	line "SALLE DE COMBAT?" ```
 
-```	text "Annuler le défi"
+`
+	text "Annuler le défi"
+	line "SALLE DE COMBAT?" 
+`
+
+
+`
+	text "Annuler le défi"
 	line "des SALLES DE"
-	cont "COMBAT?" ```
+	cont "COMBAT?" 
+`
 
-```	text "PIM & PAM: Oh,"
-	line "double zut!" ```
 
-```	text "PIM & PAM: Oh,"
-	line "mince et re-mince!" ```
+`
+	text "PIM & PAM: Oh,"
+	line "double zut!" 
+`
 
-```UseOnWhichPKMNString:
-	db "Sur quel <PK><MN>?@" ```
 
-```	text "Ici DJ LULA, la"
-	line "co-présentatrice!" ```
+`
+	text "PIM & PAM: Oh,"
+	line "mince et re-mince!" 
+`
 
-```	text "Ici DJ LULA, votre"
-	line "co-présentatrice!" ```
 
-```	text "Merci!"
-	line "Voici 50 jetons." ```
+`
+UseOnWhichPKMNString:
+	db "Sur quel <PK><MN>?@" 
+`
 
-```	text "On se refait ça"
-	line "quand tu veux!" ```
 
-```	text "Oh? Pas de"
-	line "BOITE JETON!" ```
+`
+	text "Ici DJ LULA, la"
+	line "co-présentatrice!" 
+`
 
-```	text "Oh? Tu n'as pas"
-	line "de BOITE JETON." ```
 
-```	text "Faisons un match"
-	line "un de ces jours!" ```
+`
+	text "Ici DJ LULA, votre"
+	line "co-présentatrice!" 
+`
 
-```	text "A bientôt!" ```
 
-```	text "A bientot!" ```
+`
+	text "Merci!"
+	line "Voici 50 jetons." 
+`
 
-```	text "En espérant vous"
-	line "revoir bientôt!" ```
 
-```	text "Quel prix?" ```
+`
+	text "On se refait ça"
+	line "quand tu veux!" 
+`
 
-```	text "Quel prix désires-"
-	line "tu?" ```
 
-```	text "Un #MON"
+`
+	text "Oh? Pas de"
+	line "BOITE JETON!" 
+`
+
+
+`
+	text "Oh? Tu n'as pas"
+	line "de BOITE JETON." 
+`
+
+
+`
+	text "Faisons un match"
+	line "un de ces jours!" 
+`
+
+
+`
+	text "A bientôt!" 
+`
+
+
+`
+	text "A bientot!" 
+`
+
+
+`
+	text "En espérant vous"
+	line "revoir bientôt!" 
+`
+
+
+`
+	text "Quel prix?" 
+`
+
+
+`
+	text "Quel prix désires-"
+	line "tu?" 
+`
+
+
+`
+	text "Un #MON"
 	line "pourrait sûrement"
-	cont "déplacer ça." ```
+	cont "déplacer ça." 
+`
 
-```	text "Un #MON peut"
-	line "déplacer ceci." ```
 
-```	text "Vous n'avez pas"
-	line "de place." ```
+`
+	text "Un #MON peut"
+	line "déplacer ceci." 
+`
 
-```	text "Que veux-tu"
-	line "faire?" ```
 
-```	text "Que voulez-vous"
-	line "faire?" ```
+`
+	text "Vous n'avez pas"
+	line "de place." 
+`
 
-```UseOnWhichPKMNString:
-	db "Quel <PK><MN>?@" ```
 
-```	db "Dure 2 à 3 tours."
-	next "Lanceur confus.@" ```
+`
+	text "Que veux-tu"
+	line "faire?" 
+`
 
-```	db "Peut infliger"
-	next "une brûlure.@" ```
 
-```	db "Pdt 2 à 3 tours"
-	next "et rend confus.@" ```
+`
+	text "Que voulez-vous"
+	line "faire?" 
+`
 
-```	db "Attaque pouvant"
-	next "brûler.@" ```
 
-```	db "Peut endormir la"
-	next "cible.@" ```
+`
+UseOnWhichPKMNString:
+	db "Quel <PK><MN>?@" 
+`
 
-```	db "Peut baisser"
-	next "la DEFENSE.@" ```
 
-```	db "Capacité pouvant"
-	next "endormir.@" ```
+`
+	db "Dure 2 à 3 tours."
+	next "Lanceur confus.@" 
+`
 
-```	db "Peut endormir"
-	next "la cible.@" ```
 
-```	db "Attaque pouvant"
-	next "baisser DEFENSE.@" ```
+`
+	db "Peut infliger"
+	next "une brûlure.@" 
+`
 
-```	text "Un #MON"
+
+`
+	db "Pdt 2 à 3 tours"
+	next "et rend confus.@" 
+`
+
+
+`
+	db "Attaque pouvant"
+	next "brûler.@" 
+`
+
+
+`
+	db "Peut endormir la"
+	next "cible.@" 
+`
+
+
+`
+	db "Peut baisser"
+	next "la DEFENSE.@" 
+`
+
+
+`
+	db "Capacité pouvant"
+	next "endormir.@" 
+`
+
+
+`
+	db "Peut endormir"
+	next "la cible.@" 
+`
+
+
+`
+	db "Attaque pouvant"
+	next "baisser DEFENSE.@" 
+`
+
+
+`
+	text "Un #MON"
 	line "pourrait peut-être"
-	cont "casser ça." ```
+	cont "casser ça." 
+`
 
-```	text "Un #MON peut"
-	line "le briser." ```
 
-```	db "Contre tout chan-"
-	next "gement de statut.@" ```
+`
+	text "Un #MON peut"
+	line "le briser." 
+`
 
-```	db "Annule changement"
-	next "de statut.@" ```
 
-```	text "Il n'y a rien"
-	line "là-dedans…" ```
+`
+	db "Contre tout chan-"
+	next "gement de statut.@" 
+`
 
-```	text "Voilà!" ```
 
-```	text "Il n'y a rien ici." ```
+`
+	db "Annule changement"
+	next "de statut.@" 
+`
 
-```	db "Une capacité ren-"
-	next "dant confus.@" ```
 
-```	db "Capacité rendant"
-	next "confus.@" ```
+`
+	text "Il n'y a rien"
+	line "là-dedans…" 
+`
 
-```	text "Merci!" ```
 
-```	db "Piège la cible de"
-	next "2 à 5 tours.@" ```
+`
+	text "Voilà!" 
+`
 
-```	db "Attaque qui ne"
-	next "rate jamais.@" ```
 
-```	db "Une attaque qui ne"
-	next "rate jamais.@" ```
+`
+	text "Il n'y a rien ici." 
+`
 
-```	db "Piège la cible pdt"
-	next "2 à 5 tours.@" ```
 
-```	text "Vous n'avez pas"
-	line "assez de sous." ```
+`
+	db "Une capacité ren-"
+	next "dant confus.@" 
+`
 
-```	text "Tu n'as pas assez"
-	line "d'argent." ```
 
-```	text "A bientôt,"
-	line "j'espère." ```
+`
+	db "Capacité rendant"
+	next "confus.@" 
+`
 
-```	text "A bientôt." ```
 
-```	text "Encore merci et"
-	line "à bientôt!" ```
+`
+	text "Merci!" 
+`
 
-```	text "Allez..."
-	line "Au revoir." ```
 
-```	text "Tu n'as pas de"
-	line "place." ```
+`
+	db "Piège la cible de"
+	next "2 à 5 tours.@" 
+`
 
-```	text "PAPILUSION: Piiii!" ```
 
-```	text "Pas de place." ```
+`
+	db "Attaque qui ne"
+	next "rate jamais.@" 
+`
 
-```	text "PAPILUSION: Piii!" ```
 
-```	text "CANARTICHO: Kwaa!" ```
+`
+	db "Une attaque qui ne"
+	next "rate jamais.@" 
+`
 
-```	text "<PLAYER> reçoit"
-	line "CT24." ```
 
-```	text "CANARTICHO: Ticho!" ```
+`
+	db "Piège la cible pdt"
+	next "2 à 5 tours.@" 
+`
 
-```	text "<PLAYER> reçoit"
-	line "la CT24." ```
 
-```	text "T'es balèze!" ```
+`
+	text "Vous n'avez pas"
+	line "assez de sous." 
+`
 
-```	text "Oulààà!" ```
 
-```	text "ECREMEUH: Meuh!" ```
+`
+	text "Tu n'as pas assez"
+	line "d'argent." 
+`
 
-```	text "ECREMEUH: MEU!" ```
 
-```	text "<……>"
-	line "<……>" ```
+`
+	text "A bientôt,"
+	line "j'espère." 
+`
 
-```	text "…"
-	line "…" ```
 
-```	text "Voilà!" ```
+`
+	text "A bientôt." 
+`
 
-```	text "Et voilà!" ```
 
-```	text "Allez hop!" ```
+`
+	text "Encore merci et"
+	line "à bientôt!" 
+`
 
-```	text "Merci!" ```
 
-```	text "Merci mon petit!" ```
+`
+	text "Allez..."
+	line "Au revoir." 
+`
 
-```	text "OK?" ```
 
-```	text "Est-ce correct?" ```
+`
+	text "Tu n'as pas de"
+	line "place." 
+`
 
-```	text "Perdu j'ai?" ```
 
-```	text "Pfff...perdu." ```
+`
+	text "PAPILUSION: Piiii!" 
+`
 
-```	text "C'est parti!" ```
 
-```	text "GO!" ```
+`
+	text "Pas de place." 
+`
 
-```.Wednesday: db "MERCREDI@" ```
 
-```	text "Quoi?" ```
+`
+	text "PAPILUSION: Piii!" 
+`
 
-```	text "Que faire?" ```
 
-```.Wednesday: db "MERCREDI@" ```
+`
+	text "CANARTICHO: Kwaa!" 
+`
 
-```.CancelString:
-	db "RETOUR@" ```
 
-```.CancelString:
-	db "RETOUR@" ```
+`
+	text "<PLAYER> reçoit"
+	line "CT24." 
+`
 
-```	text "..........." ```
 
-```	text "......." ```
+`
+	text "CANARTICHO: Ticho!" 
+`
 
-```	text "..." ```
+
+`
+	text "<PLAYER> reçoit"
+	line "la CT24." 
+`
+
+
+`
+	text "T'es balèze!" 
+`
+
+
+`
+	text "Oulààà!" 
+`
+
+
+`
+	text "ECREMEUH: Meuh!" 
+`
+
+
+`
+	text "ECREMEUH: MEU!" 
+`
+
+
+`
+	text "<……>"
+	line "<……>" 
+`
+
+
+`
+	text "…"
+	line "…" 
+`
+
+
+`
+	text "Voilà!" 
+`
+
+
+`
+	text "Et voilà!" 
+`
+
+
+`
+	text "Allez hop!" 
+`
+
+
+`
+	text "Merci!" 
+`
+
+
+`
+	text "Merci mon petit!" 
+`
+
+
+`
+	text "OK?" 
+`
+
+
+`
+	text "Est-ce correct?" 
+`
+
+
+`
+	text "Perdu j'ai?" 
+`
+
+
+`
+	text "Pfff...perdu." 
+`
+
+
+`
+	text "C'est parti!" 
+`
+
+
+`
+	text "GO!" 
+`
+
+
+`
+.Wednesday: db "MERCREDI@" 
+`
+
+
+`
+	text "Quoi?" 
+`
+
+
+`
+	text "Que faire?" 
+`
+
+
+`
+.Wednesday: db "MERCREDI@" 
+`
+
+
+`
+.CancelString:
+	db "RETOUR@" 
+`
+
+
+`
+.CancelString:
+	db "RETOUR@" 
+`
+
+
+`
+	text "..........." 
+`
+
+
+`
+	text "......." 
+`
+
+
+`
+	text "..." 
+`
