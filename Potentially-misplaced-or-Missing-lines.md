@@ -13,14 +13,7 @@ para "C'est @"
 text_ram wStringBuffer3
 text "."
 line "Ca va?"
-#
-text "Qui est-ce?"
 
-para "<PLAY_G>?"
-line "Une seconde..."
-
-para "<……>"
-line "<……>"
 #
 text "<PLAY_G>, salut!"
 
